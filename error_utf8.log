@@ -1,0 +1,68 @@
+﻿node : D:\Elite-Escapes\no
+de_modules\@mapbox\mapbox-
+sdk\lib\classes\mapi-clien
+t.js:25
+At line:1 char:1
++ node app.js 2>&1 | 
+Out-File -FilePath 
+error_utf8.log -Encoding 
+utf8
++ ~~~~~~~~~~~~~~~~
+    + CategoryInfo        
+      : NotSpecified: (D  
+  :\Elite-Escape...pi-c   
+ lient.js:25:String) [    
+], RemoteException
+    + FullyQualifiedError 
+   Id : NativeCommandErr  
+  or
+ 
+    throw new 
+Error('Cannot create a 
+client without an access 
+token');
+    ^
+
+Error: Cannot create a 
+client without an access 
+token
+    at 
+NodeClient.MapiClient (D:\
+Elite-Escapes\node_modules
+\@mapbox\mapbox-sdk\lib\cl
+asses\mapi-client.js:25:11
+)
+    at new NodeClient (D:\
+Elite-Escapes\node_modules
+\@mapbox\mapbox-sdk\lib\no
+de\node-client.js:7:14)
+    at createNodeClient (D
+:\Elite-Escapes\node_modul
+es\@mapbox\mapbox-sdk\lib\
+node\node-client.js:24:10)
+    at D:\Elite-Escapes\no
+de_modules\@mapbox\mapbox-
+sdk\services\service-helpe
+rs\create-service-factory.
+js:13:16
+    at Object.<anonymous> 
+(D:\Elite-Escapes\controll
+ers\listing.js:5:25)
+    at Module._compile (no
+de:internal/modules/cjs/lo
+ader:1706:14)
+    at Object..js (node:in
+ternal/modules/cjs/loader:
+1839:10)
+    at Module.load (node:i
+nternal/modules/cjs/loader
+:1441:32)
+    at Function._load (nod
+e:internal/modules/cjs/loa
+der:1263:12)
+    at 
+TracingChannel.traceSync (
+node:diagnostics_channel:3
+22:14)
+
+Node.js v22.20.0
